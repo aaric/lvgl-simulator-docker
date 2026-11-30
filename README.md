@@ -39,7 +39,7 @@ docker tag ik8share/lvgl-simulator:v261125b1 ik8share/lvgl-simulator:latest
 
 ## 2 Docker deploy
 
-### 2.1 compose.yaml - [Docker Hub](hub.docker.com)
+### 2.1 compose.yaml - [Docker Hub](https://hub.docker.com)
 
 ```yaml
 services:
@@ -61,7 +61,7 @@ services:
       - "5173:5173"
 ```
 
-### 2.2 compose.yaml - [Aliyun ACR](registry.cn-hangzhou.aliyuncs.com)
+### 2.2 compose.yaml - [AliYun ACR](https://cr.console.aliyun.com)
 
 ```yaml
 services:
